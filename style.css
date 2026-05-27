@@ -9,5 +9,111 @@ body {
     background:#1f1f1f;
     display: flex;
     justify-content: center;
-    paddindg: 40px 0;
+    padding: 40px 0;
+}
+
+.container {
+    width: 900px;
+    background: white;
+    padding: 40px;
+    border-radius: 12px;
+}
+
+.topo h1 {
+    margin-top: 10px;
+    font-size: 42px;
+}
+
+.topo small {
+    color: #c0392b;
+    text-transform: uppercase;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+.container > img {
+    width: 100%;
+    border-radius: 18px;
+    margin: 25px 0;
+}
+
+.descricao {
+    color:#555;
+    line-height: 1.7;
+    margin-bottom: 40px;
+}
+
+.secao h2{
+    font-size: 32px;
+    margin-bottom: 20px;
+}
+
+.secao p {
+    line-height: 1.8;
+    color: #444;
+}
+
+.card {
+    margin-top: 40px;
+}
+
+.card img {
+    width: 100%;
+    border-radius: 18px;
+    margin-bottom: 20px;
+}
+
+.card h3 {
+    font-size: 28px;
+    margin-bottom: 15px;
+}
+
+.card p {
+    line-height: 1.7;
+    color: #444;
+}
+
+.local {
+    margin-top: 15px;
+    color: #c0392b;
+    font-weight: bold;
+}
+
+.tags{
+    margin-top:15px;
+    display:flex;
+    gap:10px;
+    flex-wrap:wrap;
+}
+
+.tags span{
+    background:#f1f1f1;
+    padding:8px 14px;
+    border-radius:20px;
+    font-size:14px;
+    font-weight:600;
+}
+.final{
+    margin-top: 60px;
+    padding-top: 30px;
+    border-top: 1px solid #ddd;
+    text-align: center;
+}
+
+.final p{
+    color:#555;
+    line-height:1.8;
+    font-size:16px;
+}
+
+.creditos{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    gap:8px;
+
+    margin-top:40px;
+    padding:20px 0;
+
+    color:#555;
+    font-size:14px;
 }
